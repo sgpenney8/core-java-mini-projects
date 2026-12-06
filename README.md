@@ -1,3 +1,24 @@
+# Banking Application - Phase 1
+
+## Original Project and Attribution
+
+**Original Author:** ajitagupta
+
+**Original Project:** https://github.com/ajitagupta/core-java-mini-projects/blob/main/BankingApp.java
+
+The original project is a Core Java CLI banking application. It allows users to create bank accounts, view account information, search for accounts, deposit money, and withdraw money. The program uses Scanner to receive input from the user through the console. The program contains two classes: BankDetails and BankingApp.
+
+## Planned New Feature: Transaction History
+
+For my new feature, I plan to add a transaction history option that allows users to view their previous deposits and withdrawals.
+
+I will add an ArrayList to the BankDetails class to store the transactions for each account. I will modify the existing deposit and withdrawal methods so that each successful transaction is added to the ArrayList. I will also create a new method that uses a loop to display the transaction history.
+
+In the BankingApp class, I will add a new option to the main menu that allows users to view their transaction history. This feature will improve the program by allowing users to keep track of their previous transactions instead of only being able to see their current balance.
+
+
+# Original Repository Documentation
+
 # Learning Java with Projects
 
 ![Static Badge](https://img.shields.io/badge/Core%20Java-Bootcamp-blue)
