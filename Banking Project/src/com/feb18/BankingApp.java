@@ -84,6 +84,21 @@ class BankDetails {
 			System.out.println("Your balance is less than " + amt + "\tTransaction failed...!!");
 		}
 	}
+	
+	//written by me
+	public void showTransactionHistory() {
+	    System.out.println("--- Transaction History ---");
+
+	    if (transactionHistory.isEmpty()) {
+	        System.out.println("No transactions yet.");
+	    } else {
+	        for (int i = 0; i < transactionHistory.size(); i++) {
+	            System.out.println(transactionHistory.get(i));
+	        }
+	    }
+
+	    System.out.println("Current balance: $" + balance);
+	}
 
 	// method to search an account number
 	public boolean search(String ac_no) {
