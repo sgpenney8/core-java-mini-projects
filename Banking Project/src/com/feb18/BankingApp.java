@@ -121,7 +121,7 @@ public class BankingApp {
 			C[i] = new BankDetails();
 			C[i].openAccount();
 		}
-		// loop runs until number 5 is not pressed to exit
+		// loop runs until number 6 is not pressed to exit
 		int ch;
 		do {
 			System.out.println("\n ***Banking System Application***");
@@ -183,10 +183,11 @@ public class BankingApp {
 				System.out.print("Enter Account no. : ");
 				ac_no = sc.next();
 				found = false;
+				
 				for (int i = 0; i < C.length; i++) {
 					found = C[i].search(ac_no);
 					if (found) {
-						C[i].deposit();
+						C[i].showTransactionHistory();
 						break;
 					}
 				}
@@ -198,6 +199,6 @@ public class BankingApp {
 				System.out.println("See you soon...");
 				break;
 			}
-		} while (ch != 5);
+		} while (ch != 6);
 	}
 }
